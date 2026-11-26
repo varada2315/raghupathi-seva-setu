@@ -106,6 +106,22 @@ function About() {
             </p>
           </div>
 
+          <div className="block fade in" style={{ padding: "2rem 0" }}>
+            <h2 style={{ color: "var(--green)", marginBottom: "1.5rem" }}>{t("Our History & Legacy", "हमारा इतिहास और विरासत")}</h2>
+            <p>
+              {t(
+                "The Pandit Raghunath Prasad Charitable Trust was established to carry forward the humanitarian ideals of its namesake. Pandit Raghunath Prasad was known for his unwavering commitment to social upliftment and healthcare for the poor. Today, the trust stands as a symbol of that legacy, working tirelessly across multiple states to ensure that no one is left behind in the journey towards health and empowerment.",
+                "पंडित रघुनाथ प्रसाद चैरिटेबल ट्रस्ट की स्थापना उनके नाम के मानवीय आदर्शों को आगे बढ़ाने के लिए की गई थी। पंडित रघुनाथ प्रसाद गरीबों के लिए सामाजिक उत्थान और स्वास्थ्य देखभाल के प्रति अपनी अटूट प्रतिबद्धता के लिए जाने जाते थे। आज, ट्रस्ट उस विरासत के प्रतीक के रूप में खड़ा है, जो स्वास्थ्य और सशक्तिकरण की दिशा में कोई पीछे न छूटे, यह सुनिश्चित करने के लिए कई राज्यों में अथक प्रयास कर रहा है।"
+              )}
+            </p>
+            <p style={{ marginTop: "1rem" }}>
+              {t(
+                "Starting as a small initiative in Alwar, Rajasthan, the trust has expanded its reach to include the Delhi National Capital Region (NCR). Our multifaceted approach covers everything from primary medical care to educational support and environmental sustainability projects.",
+                "राजस्थान के अलवर में एक छोटी सी पहल के रूप में शुरू होकर, ट्रस्ट ने दिल्ली राष्ट्रीय राजधानी क्षेत्र (NCR) को शामिल करने के लिए अपनी पहुँच का विस्तार किया है। हमारा बहुआयामी दृष्टिकोण प्राथमिक चिकित्सा देखभाल से लेकर शैक्षिक सहायता और पर्यावरणीय स्थिरता परियोजनाओं तक सब कुछ कवर करता है।"
+              )}
+            </p>
+          </div>
+
           <div className="two-col fade in" style={{ marginTop: "1rem" }}>
             <div className="card" style={{ textAlign: "left", borderTopColor: "var(--green)" }}>
               <div className="icon">

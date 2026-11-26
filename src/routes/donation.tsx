@@ -1,11 +1,11 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 
-export const Route = createFileRoute("/donate")({
-  component: Donate,
+export const Route = createFileRoute("/donation")({
+  component: Donation,
 });
 
-function Donate() {
+function Donation() {
   const [lang, setLang] = useState<"en" | "hi">("en");
 
   useEffect(() => {
@@ -19,11 +19,11 @@ function Donate() {
     <>
       <header className="hero" style={{ padding: "3.5rem 0 2.5rem" }}>
         <div className="hero-inner">
-          <h1 className="fade in">{t("Partner With Us", "हमारे साथ जुड़ें")}</h1>
+          <h1 className="fade in">{t("Make a Donation", "दान करें")}</h1>
           <div className="hi-title fade in">
             {t(
-              "Together we extend healthcare to those who need it most",
-              "मिलकर हम स्वास्थ्य सेवा उन तक पहुँचाते हैं जिन्हें इसकी सबसे अधिक आवश्यकता है"
+              "Your contribution directly supports our healthcare mission",
+              "आपका योगदान सीधे हमारे स्वास्थ्य मिशन का समर्थन करता है"
             )}
           </div>
           <div className="ornament fade in"></div>
@@ -86,12 +86,22 @@ function Donate() {
 
           <div className="qr-box fade in">
             <img
-              src="/qr-federal-bank.png"
+              src="/fedralbank.jpeg"
               alt="Federal Bank UPI QR Code"
               style={{ maxWidth: "280px" }}
             />
             <p>{t("Scan & Pay with any UPI App", "किसी भी UPI ऐप से स्कैन करें और भुगतान करें")}</p>
             <small style={{ color: "#666" }}>pandit15006qr@fbl</small>
+            <div style={{ marginTop: "1.5rem" }}>
+              <a
+                href="https://wa.me/919782222919?text=I%20have%20made%20a%20contribution.%20Here%20is%20the%20screenshot."
+                className="btn btn-outline"
+                style={{ display: "inline-flex", alignItems: "center", gap: "0.5rem" }}
+              >
+                <i className="fa-brands fa-whatsapp"></i>
+                {t("Send Screenshot to WhatsApp", "वॉट्सऐप पर स्क्रीनशॉट भेजें")}
+              </a>
+            </div>
           </div>
 
           <div className="feature-banner fade in" style={{ marginTop: "3rem" }}>
@@ -151,6 +161,16 @@ function Donate() {
               {t(
                 "All contributions to the Trust are eligible for tax deduction under Section 80G of the Income Tax Act. Receipts are issued via email.",
                 "ट्रस्ट को दिए गए सभी योगदान आयकर अधिनियम की धारा 80G के अंतर्गत कर कटौती के लिए पात्र हैं। रसीदें ईमेल द्वारा जारी की जाती हैं।"
+              )}
+            </p>
+          </div>
+
+          <div className="block fade in" style={{ marginTop: "2rem", textAlign: "center" }}>
+            <h3 style={{ color: "var(--green)" }}>{t("Your Support Matters", "आपका समर्थन मायने रखता है")}</h3>
+            <p style={{ maxWidth: "800px", margin: "1rem auto" }}>
+              {t(
+                "Every rupee contributed goes directly towards the medical supplies, staff salaries for mobile clinics, and community outreach programmes. We ensure that your hard-earned money is used effectively to bring a smile to someone's face.",
+                "योगदान दिया गया प्रत्येक रुपया सीधे चिकित्सा आपूर्ति, मोबाइल क्लीनिकों के लिए कर्मचारियों के वेतन और सामुदायिक सेवा कार्यक्रमों में जाता है। हम यह सुनिश्चित करते हैं कि आपकी मेहनत की कमाई का उपयोग किसी के चेहरे पर मुस्कान लाने के लिए प्रभावी ढंग से किया जाए।"
               )}
             </p>
           </div>

@@ -105,10 +105,23 @@ function Registrations() {
           </div>
           <p style={{ textAlign: "center", marginTop: "2.5rem", color: "#666", fontStyle: "italic" }}>
             {t(
-              "Copies of all registration certificates are available on request via email.",
-              "सभी पंजीकरण प्रमाणपत्रों की प्रतियाँ ईमेल पर अनुरोध करने पर उपलब्ध हैं।"
+              "Copies of all registration certificates are available on request via email. We maintain strict compliance with all government regulations to ensure full accountability to our donors and the public.",
+              "सभी पंजीकरण प्रमाणपत्रों की प्रतियाँ ईमेल पर अनुरोध करने पर उपलब्ध हैं। हम अपने दाताओं और जनता के प्रति पूर्ण जवाबदेही सुनिश्चित करने के लिए सभी सरकारी नियमों का सख्त अनुपालन बनाए रखते हैं।"
             )}
           </p>
+          <div className="block fade in" style={{ marginTop: "2rem", borderTop: "1px solid #eee", paddingTop: "2rem" }}>
+            <h3 style={{ textAlign: "center", color: "var(--green)", marginBottom: "1rem" }}>{t("Our Statutory Commitments", "हमारी वैधानिक प्रतिबद्धताएं")}</h3>
+            <div className="two-col">
+              <div>
+                <p><strong>{t("Annual Audits", "वार्षिक ऑडिट")}</strong></p>
+                <p>{t("Our accounts are audited annually by certified Chartered Accountants to maintain financial integrity.", "वित्तीय अखंडता बनाए रखने के लिए प्रमाणित चार्टर्ड अकाउंटेंट्स द्वारा हमारे खातों का वार्षिक ऑडिट किया जाता है।")}</p>
+              </div>
+              <div>
+                <p><strong>{t("Reporting", "रिपोर्टिंग")}</strong></p>
+                <p>{t("Regular reports are submitted to Niti Aayog and MCA as per statutory requirements for NGOs.", "NGO के लिए वैधानिक आवश्यकताओं के अनुसार नीति आयोग और MCA को नियमित रिपोर्ट प्रस्तुत की जाती है।")}</p>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
     </>

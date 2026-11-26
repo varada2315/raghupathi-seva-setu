@@ -28,9 +28,15 @@ export function Navbar() {
   return (
     <>
       <div className="top-strip"></div>
+      {isOpen && (
+        <div 
+          className="fixed inset-0 bg-black/50 z-[900] transition-opacity"
+          onClick={() => setIsOpen(false)}
+        />
+      )}
       <nav className="navbar">
         <div className="nav-inner">
-          <Link to="/" className="brand">
+          <Link to="/" className="brand" onClick={() => setIsOpen(false)}>
             <div className="brand-mark">ॐ</div>
             <div className="brand-text">
               <span className="en">{t("Pandit Raghunath Prasad", "पंडित रघुनाथ प्रसाद")}</span>
@@ -45,11 +51,12 @@ export function Navbar() {
             <i className={`fa-solid ${isOpen ? 'fa-xmark' : 'fa-bars'}`}></i>
           </button>
           <div className={`nav-links ${isOpen ? "open" : ""}`}>
-            <Link to="/" activeProps={{ className: "active" }}>{t("Home", "मुख्य पृष्ठ")}</Link>
-            <Link to="/about" activeProps={{ className: "active" }}>{t("About", "परिचय")}</Link>
-            <Link to="/registrations" activeProps={{ className: "active" }}>{t("Registrations", "पंजीकरण")}</Link>
-            <Link to="/donate" activeProps={{ className: "active" }}>{t("Partner With Us", "साझेदार बनें")}</Link>
-            <button className="lang-toggle" onClick={toggleLang}>
+            <Link to="/" activeProps={{ className: "active" }} onClick={() => setIsOpen(false)}>{t("Home", "मुख्य पृष्ठ")}</Link>
+            <Link to="/about" activeProps={{ className: "active" }} onClick={() => setIsOpen(false)}>{t("About", "परिचय")}</Link>
+            <Link to="/donation" activeProps={{ className: "active" }} onClick={() => setIsOpen(false)}>{t("Donation", "दान")}</Link>
+            <Link to="/careers" activeProps={{ className: "active" }} onClick={() => setIsOpen(false)}>{t("Careers", "रोजगार")}</Link>
+            <Link to="/registrations" activeProps={{ className: "active" }} onClick={() => setIsOpen(false)}>{t("Registrations", "पंजीकरण")}</Link>
+            <button className="lang-toggle" onClick={() => { toggleLang(); setIsOpen(false); }}>
               {lang === "hi" ? "EN" : "हिन्दी"}
             </button>
           </div>

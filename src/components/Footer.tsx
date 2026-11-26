@@ -55,10 +55,13 @@ export function Footer() {
               <Link to="/about">{t("About Us", "हमारे बारे में")}</Link>
             </p>
             <p>
-              <Link to="/registrations">{t("Registrations", "पंजीकरण")}</Link>
+              <Link to="/donation">{t("Donation", "दान")}</Link>
             </p>
             <p>
-              <Link to="/donate">{t("Partner With Us", "साझेदार बनें")}</Link>
+              <Link to="/careers">{t("Careers", "रोजगार")}</Link>
+            </p>
+            <p>
+              <Link to="/registrations">{t("Registrations", "पंजीकरण")}</Link>
             </p>
           </div>
         </div>

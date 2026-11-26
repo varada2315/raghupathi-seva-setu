@@ -17,13 +17,13 @@ export default defineConfig({
       port: 6713,
       strictPort: true,
       host: true,
-      allowedHosts: ["raga.cyberpunk.co.in"],
+      allowedHosts: ["raga.cyberpunk.co.in", "prpctrust.in", "www.prpctrust.in"],
     },
     preview: {
       port: 6713,
       strictPort: true,
       host: true,
-      allowedHosts: ["raga.cyberpunk.co.in"],
+      allowedHosts: ["raga.cyberpunk.co.in", "prpctrust.in", "www.prpctrust.in"],
     },
   },
 });
